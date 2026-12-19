@@ -19,8 +19,9 @@
     <ul>
       <li><strong>利用者が保存・作成する情報:</strong> ダウンロードした動画・音声、メモ、ブックマーク、隠しフォルダの情報、サムネイル、整理情報、設定、保存先、再生状態および画面復元用の情報。</li>
       <li><strong>Webページの情報:</strong> 本アプリ内のWebViewで利用者が開いたサイトのCookie、ローカルストレージ、キャッシュ、ログイン状態、タブ、閲覧履歴、ページから取得した情報。</li>
+      <li><strong>ページ再開用の入力欄:</strong> 利用者がページ上の入力を再開できるよう、通常の入力内容を端末内で暗号化して保存することがあります。パスワード、ワンタイムコード、クレジットカード・デビットカード情報、決済・認証ページの入力欄は保存対象から除外します。</li>
       <li><strong>端末の機能へのアクセス:</strong> 保存、カメラ、マイク、位置情報、通知、Bluetooth等の許可は、対応機能を利用するときにOSを通じて確認します。許可しない場合、その機能は利用できません。</li>
-      <li><strong>認証情報:</strong> 利用者が第三者サイトへログインする場合、認証はそのサイトと利用者の端末・認証プロバイダーとの間で行われます。パスキーを利用する場合、秘密鍵はAndroidの認証基盤または利用者が選択したパスワード管理サービスが保持し、本アプリは秘密鍵を読み取り、保存し、またはエクスポートしません。</li>
+      <li><strong>認証情報:</strong> 利用者が第三者サイトへログインする場合、認証はそのサイトと利用者の端末・認証プロバイダーとの間で行われます。保存済みパスワードはAndroid Autofillを介して、利用者が選択したパスワード管理アプリから入力し、本アプリは保存しません。パスキーを利用する場合、秘密鍵はAndroidの認証基盤または利用者が選択したパスワード管理サービスが保持し、本アプリは秘密鍵を読み取り、保存し、またはエクスポートしません。</li>
     </ul>
 
     <h2>2. 利用目的</h2>
@@ -65,8 +66,9 @@
       <ul>
         <li><strong>User-created and saved information:</strong> downloaded videos and audio, memos, bookmarks, hidden-folder information, thumbnails, organization metadata, settings, storage locations, playback state, and screen-restoration data.</li>
         <li><strong>Web page information:</strong> cookies, local storage, cache, login state, tabs, browsing history, and information obtained from pages the user opens in the App’s WebViews.</li>
+        <li><strong>Input fields for page restoration:</strong> ordinary form input may be encrypted and retained on the device so the user can resume a page. Password fields, one-time codes, credit and debit card information, and fields on payment or authentication pages are excluded.</li>
         <li><strong>Device features:</strong> access to storage, camera, microphone, location, notifications, Bluetooth, and similar features is requested through Android when the corresponding feature is used. If permission is declined, that feature may not work.</li>
-        <li><strong>Authentication information:</strong> when a user signs in to a third-party website, authentication takes place between that website, the user’s device, and the user’s credential provider. For passkeys, private keys remain with Android’s credential infrastructure or the password manager selected by the user. The App does not read, store, or export private keys.</li>
+        <li><strong>Authentication information:</strong> when a user signs in to a third-party website, authentication takes place between that website, the user’s device, and the user’s credential provider. Saved passwords are supplied through Android Autofill from the password manager selected by the user, and the App does not store them. For passkeys, private keys remain with Android’s credential infrastructure or the password manager selected by the user. The App does not read, store, or export private keys.</li>
       </ul>
 
       <h2>2. How information is used</h2>
