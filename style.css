@@ -166,19 +166,3 @@ footer {
     border-radius: 12px;
   }
 }
-
-table {
-  border-collapse: collapse;
-  margin: 1rem 0;
-}
-
-th,
-td {
-  border: 1px solid var(--line);
-  padding: 8px 14px;
-  text-align: left;
-}
-
-th {
-  background: var(--accent-soft);
-}
